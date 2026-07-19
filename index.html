@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Raghul Krishna K.N — Web Engineering &amp; Applied AI</title>
+<meta name="description" content="Raghul Krishna K.N — Python developer building production web apps and applied-AI systems (NLP, computer vision, LLM integration). Django, Flask, AWS, Azure.">
+<meta name="theme-color" content="#0a0b0e">
+
+<meta property="og:title" content="Raghul Krishna K.N — Web Engineering &amp; Applied AI">
+<meta property="og:description" content="Python full-stack developer and applied-AI engineer — Django, Flask, NLP, computer vision, LLM integration, deployed on AWS and Azure.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/raghul-photo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script>
+  /* Set theme before first paint so there's no flash of the wrong colour scheme */
+  (function(){
+    try{
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', theme);
+    }catch(e){
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  })();
+</script>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="logo"><span class="logo-mark"></span>Raghul Krishna K.N</div>
+  <nav class="links">
+    <a href="#work" class="js-scroll">Capabilities</a>
+    <a href="#projects" class="js-scroll">Projects</a>
+    <a href="#process" class="js-scroll">Process</a>
+    <a href="#education" class="js-scroll">Education</a>
+    <a href="#teach" class="js-scroll">Teaching</a>
+    <a href="#contact" class="js-scroll">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a href="resume.pdf" target="_blank" rel="noopener" class="nav-cta resume-link">Resume</a>
+    <a href="https://github.com/Raghulkrish-eng" target="_blank" rel="noopener" class="nav-cta resume-link">GitHub</a>
+    <a class="nav-cta js-scroll" href="#contact">Get in touch</a>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2.5 12h3M18.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+    </button>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+<nav class="mobile-panel" aria-label="Mobile navigation">
+  <a href="#work" class="js-scroll">Capabilities</a>
+  <a href="#projects" class="js-scroll">Projects</a>
+  <a href="#process" class="js-scroll">Process</a>
+  <a href="#education" class="js-scroll">Education</a>
+  <a href="#teach" class="js-scroll">Teaching</a>
+  <a href="#contact" class="js-scroll">Contact</a>
+  <div class="mobile-ctas">
+    <a href="resume.pdf" target="_blank" rel="noopener" class="nav-cta">Resume</a>
+    <a href="https://github.com/Raghulkrish-eng" target="_blank" rel="noopener" class="nav-cta">GitHub</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="status-pill"><span class="dot-live"></span>Open to full-time roles &amp; freelance projects</div>
+        <div class="eyebrow">Python Full-Stack Developer &middot; AI &amp; Web Solutions Engineer</div>
+        <h1>Where production web apps<br>meet <span class="grad">applied AI.</span></h1>
+        <p class="sub">2+ years building full-stack web applications and AI-powered systems — Django and Flask backends, NLP, computer vision, and LLM/chatbot integration with the Gemini API — deployed on AWS and Azure. Currently at Accent Techno Soft, Coimbatore.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScmzXDDE-UEUnWmqiSHfpnW2CSogtpRKBeoyyqzqfjIe2u3VQ/formResponse" target="_blank" rel="noopener">Start a project</a>
+          <a class="btn btn-ghost js-scroll" href="#work">See capabilities</a>
+        </div>
+        <div class="stat-bar">
+          <div class="cell"><b>2+ yrs</b><span>Professional experience</span></div>
+          <div class="cell"><b>70+</b><span>Projects delivered</span></div>
+          <div class="cell"><b>Django / Flask</b><span>Core web stack</span></div>
+          <div class="cell"><b>AWS / Azure</b><span>Deployment &amp; infra</span></div>
+        </div>
+      </div>
+      <div class="device reveal" id="tiltWrap">
+        <div class="device-glow"></div>
+        <div class="device-frame" id="tiltFrame">
+          <img src="images/raghul-photo.jpg" alt="Portrait of Raghul Krishna K.N">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Capabilities</div>
+      <h2>One skill set, four disciplines.</h2>
+      <p>Every project moves through the same hands — from the backend to the model to the server it runs on — so nothing gets lost in translation between teams.</p>
+    </div>
+    <div class="cap-grid">
+      <div class="cap-card glass reveal">
+        <div class="cap-icon"><svg viewBox="0 0 24 24"><path d="M8 3l-5 9 5 9M16 3l5 9-5 9"/></svg></div>
+        <h3>Web Engineering</h3>
+        <p>Production-grade backends and APIs built for real traffic, not demos.</p>
+        <div class="cap-tags"><span>Django</span><span>Flask</span><span>REST APIs</span><span>MySQL</span></div>
+      </div>
+      <div class="cap-card glass reveal">
+        <div class="cap-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3>Applied AI</h3>
+        <p>NLP, computer vision, and LLM/chatbot integration, built to solve an actual problem, not just showcase a model.</p>
+        <div class="cap-tags"><span>NLTK</span><span>Gemini API</span><span>OpenCV / CNN</span><span>Scikit-learn</span><span>TensorFlow</span></div>
+      </div>
+      <div class="cap-card glass reveal">
+        <div class="cap-icon"><svg viewBox="0 0 24 24"><path d="M3 15a4 4 0 004 4h10a4 4 0 000-8 5 5 0 00-9.6-2A4.5 4.5 0 003 15z"/></svg></div>
+        <h3>Cloud &amp; Deployment</h3>
+        <p>Shipping and running what gets built — not handing it off half-finished.</p>
+        <div class="cap-tags"><span>AWS S3</span><span>Azure VMs</span><span>Azure DevOps</span><span>Git / CI-CD</span></div>
+      </div>
+      <div class="cap-card glass reveal">
+        <div class="cap-icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M12 20V4M20 20v-7"/></svg></div>
+        <h3>Data Analytics &amp; Teaching</h3>
+        <p>Two years teaching Data Analytics professionally, in Tamil or English — 102+ workshops, 1,000+ students, 40+ institutions.</p>
+        <div class="cap-tags"><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Bilingual</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Featured Projects</div>
+      <h2>A sample of the 70+ shipped.</h2>
+      <p>Selected builds across web development, machine learning, NLP, and computer vision — all delivered end-to-end, from design through deployment.</p>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card glass reveal">
+        <span class="proj-kicker">Applied AI</span>
+        <h3>AI Chatbot with LLM Integration</h3>
+        <p>Conversational AI chatbot combining NLTK for NLP with the Gemini API for response generation — a pattern directly reusable for custom AI-agent projects.</p>
+        <div class="proj-tags"><span>Python</span><span>NLTK</span><span>Gemini API</span></div>
+      </div>
+      <div class="proj-card glass reveal">
+        <span class="proj-kicker">Healthcare &middot; Computer Vision</span>
+        <h3>Healthcare Prediction Systems</h3>
+        <p>Production Django web apps for healthcare ML, including CNN-based diabetic retinopathy and skin cancer detection. Zero major defects post-production.</p>
+        <div class="proj-tags"><span>Django</span><span>CNN</span><span>Machine Learning</span></div>
+      </div>
+      <div class="proj-card glass reveal">
+        <span class="proj-kicker">Web + ML</span>
+        <h3>Sales Forecasting Web App</h3>
+        <p>Full-stack forecasting application with a Django backend, integrated ML model, and interactive frontend — delivered on time with production deployment.</p>
+        <div class="proj-tags"><span>Django</span><span>Scikit-learn</span><span>Flask</span></div>
+      </div>
+      <div class="proj-card glass reveal">
+        <span class="proj-kicker">Computer Vision</span>
+        <h3>Vehicle Detection System</h3>
+        <p>Real-time vehicle detection and tracking built with OpenCV — computer vision techniques directly applicable to IoT and monitoring use cases.</p>
+        <div class="proj-tags"><span>Python</span><span>OpenCV</span></div>
+      </div>
+      <div class="proj-card glass reveal">
+        <span class="proj-kicker">Accessibility &middot; NLP + CV</span>
+        <h3>Sign Language Converter</h3>
+        <p>Accessibility-focused application translating sign language gestures into text and speech, combining computer vision with NLP.</p>
+        <div class="proj-tags"><span>Computer Vision</span><span>NLP</span></div>
+      </div>
+      <div class="proj-card glass reveal">
+        <span class="proj-kicker">Business Analytics</span>
+        <h3>30+ More — Web, ML, NLP, CV</h3>
+        <p>Fraud detection, DVD rental analytics (KMeans / Random Forest), Power BI sales dashboards, IPL data analytics (Streamlit), an expense tracker, employee attrition prediction, and more.</p>
+        <div class="proj-tags"><span>Power BI</span><span>Streamlit</span><span>XGBoost</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">How a project moves</div>
+      <h2>Discovery to deployment, one continuous build.</h2>
+    </div>
+    <div class="process">
+      <div class="proc-step reveal">
+        <div class="proc-num">01</div>
+        <h3>Discovery</h3>
+        <p>Understand the actual problem before touching a single line of code.</p>
+      </div>
+      <div class="proc-step reveal">
+        <div class="proc-num">02</div>
+        <h3>Design</h3>
+        <p>Architecture and data flow mapped out so the build doesn't need a rewrite halfway through.</p>
+      </div>
+      <div class="proc-step reveal">
+        <div class="proc-num">03</div>
+        <h3>Development</h3>
+        <p>Backend, model, and integration built together, tested against real inputs, not stubs.</p>
+      </div>
+      <div class="proc-step reveal">
+        <div class="proc-num">04</div>
+        <h3>Deployment</h3>
+        <p>Shipped to AWS or Azure and handed over working — first time, on time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="teach" class="wrap">
+    <div class="teach glass reveal">
+      <div class="teach-top">
+        <div>
+          <div class="eyebrow">Also, I teach</div>
+          <h2 style="font-size:clamp(1.5rem,2.4vw,2.1rem);">Data Analytics, in either language.</h2>
+        </div>
+        <div class="lang-toggle" id="langToggle">
+          <div class="thumb"></div>
+          <button type="button" data-lang="en" class="active">English</button>
+          <button type="button" data-lang="ta">தமிழ்</button>
+        </div>
+      </div>
+      <div class="teach-text">
+        <p class="active" data-lang="en">Alongside development work, I teach Data Analytics — Excel, Python, SQL — in English or Tamil, explained with the same clarity whichever language gets the idea across faster.</p>
+        <p data-lang="ta">டெவலப்மென்ட் வேலைக்கு இணையாக, நான் டேட்டா அனலிட்டிக்ஸ் — Excel, Python, SQL — ஆங்கிலத்திலோ தமிழிலோ, எந்த மொழி கருத்தை வேகமாக புரியவைக்குமோ அதே தெளிவுடன் கற்பிக்கிறேன்.</p>
+      </div>
+      <div class="teach-note">Written and delivered natively in both languages — not machine-translated.</div>
+    </div>
+  </section>
+
+  <section id="education" class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Education &amp; Certifications</div>
+      <h2>Foundation, and what's kept current.</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card glass reveal">
+        <h3>Education</h3>
+        <div class="edu-sub">Coimbatore, Tamil Nadu</div>
+        <div class="edu-item"><span>Professional Certificate — Data Analytics &amp; Data Science</span><span>KGISL Micro College, 2024</span></div>
+        <div class="edu-item"><span>B.E., Mechanical Engineering</span><span>Sri Ramakrishna Institute of Technology, 2024</span></div>
+        <div class="edu-item"><span>Diploma, Mechanical Engineering</span><span>Sri Ramakrishna Polytechnic College, 2021</span></div>
+      </div>
+      <div class="edu-card glass reveal">
+        <h3>Certifications</h3>
+        <div class="edu-sub">Kept current with the stack</div>
+        <div class="cert-tags">
+          <span>Introduction to Generative AI (Google)</span>
+          <span>Azure Virtual Machine &amp; Web Server</span>
+          <span>Azure DevOps Boards</span>
+          <span>AWS S3 Basics</span>
+          <span>Python Basics</span>
+          <span>ChatGPT for Microsoft Excel</span>
+          <span>Basic Web Designing</span>
+          <span>Cambridge Assessment English (A2)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="contact-grid reveal">
+      <div class="contact-copy">
+        <div class="eyebrow">Get in touch</div>
+        <h2 style="font-size:clamp(1.7rem,3vw,2.3rem); margin-bottom:14px;">Have a build, or a doubt to clear?</h2>
+        <p>Whether it's a full web + AI project, a role you think I'd fit, or a Data Analytics concept to untangle — send a note and I'll reply with next steps.</p>
+        <ul class="contact-list">
+          <li><span class="dot"></span>raghulk220@gmail.com</li>
+          <li><span class="dot"></span><a href="https://wa.me/917339563351" target="_blank" rel="noopener">+91 7339563351 &middot; WhatsApp</a></li>
+          <li><span class="dot"></span><a href="https://linkedin.com/in/raghul-krishna-k-n-r1921" target="_blank" rel="noopener" style="color:var(--text-lo); text-decoration:underline;">linkedin.com/in/raghul-krishna-k-n-r1921</a></li>
+          <li><span class="dot"></span><a href="https://github.com/Raghulkrish-eng" target="_blank" rel="noopener" style="color:var(--text-lo); text-decoration:underline;">github.com/Raghulkrish-eng</a></li>
+          <li><span class="dot"></span>Available 5 PM – 10 PM (IST), daily</li>
+          <li><span class="dot"></span>Live sessions in Coimbatore &middot; Remote work, worldwide</li>
+        </ul>
+      </div>
+      <form class="glass" id="contactForm">
+        <!-- Get a free access key at https://web3forms.com and paste it below.
+             That's the only setup required — no server, no email app opens. -->
+        <input type="hidden" name="access_key" value="d40ccf99-4944-4ae4-8320-310f2140e1c5">
+        <input type="hidden" name="subject" value="New portfolio inquiry">
+        <input type="checkbox" name="botcheck" class="hidden-field" tabindex="-1" autocomplete="off">
+
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label id="reasonLabel">This is about</label>
+          <div class="cselect" id="reasonSelect">
+            <button type="button" class="cselect-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="reasonLabel">
+              <span class="cselect-value">A development project</span>
+              <svg class="cselect-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <ul class="cselect-list" role="listbox" tabindex="-1" aria-labelledby="reasonLabel" hidden>
+              <li role="option" data-value="A development project" aria-selected="true" class="active">A development project</li>
+              <li role="option" data-value="A job opportunity" aria-selected="false">A job opportunity</li>
+              <li role="option" data-value="Data Analytics tutoring" aria-selected="false">Data Analytics tutoring</li>
+              <li role="option" data-value="Something else" aria-selected="false">Something else</li>
+            </ul>
+            <input type="hidden" name="reason" id="reason" value="A development project">
+          </div>
+        </div>
+        <div class="field">
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" rows="4" placeholder="Tell me a bit about it" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="form-note">Sent directly to my inbox — no email app opens.</p>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>&copy; <span id="year"></span> Raghul Krishna K.N</span>
+  <span>Web Engineering &middot; Applied AI &middot; Data Analytics Teaching</span>
+</footer>
+
+<div class="toast" id="toast">Email copied — raghulk220@gmail.com</div>
+
+<script src="script.js"></script>
+</body>
+</html>
